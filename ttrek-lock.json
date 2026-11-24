@@ -1,0 +1,142 @@
+{
+  "packages": {
+    "stripe-sdk-tcl-core": {
+      "version": "0.1.1",
+      "requires": {
+        "tcl": "^9.1.0",
+        "trequests": "^1.3.0",
+        "tjson": "^1.0.30",
+        "thashlib": "^0.1.1"
+      },
+      "iuse": [
+
+      ],
+      "use": [
+
+      ],
+      "languages": [
+        "TCL"
+      ]
+    },
+    "zlib": {
+      "version": "1.3.2",
+      "iuse": [
+        "static"
+      ],
+      "use": [
+        "-static"
+      ],
+      "requires": {
+
+      },
+      "languages": [
+        "C"
+      ]
+    },
+    "openssl": {
+      "version": "3.5.9",
+      "iuse": [
+        "static"
+      ],
+      "use": [
+        "-static"
+      ],
+      "requires": {
+
+      },
+      "languages": [
+        "C"
+      ]
+    },
+    "tcl": {
+      "version": "9.1.0",
+      "iuse": [
+        "debug",
+        "sanitize",
+        "static"
+      ],
+      "use": [
+        "-debug",
+        "-sanitize",
+        "-static"
+      ],
+      "requires": {
+        "zlib": "^1.3.1"
+      },
+      "languages": [
+        "C",
+        "TCL"
+      ]
+    },
+    "curl": {
+      "version": "8.23.0",
+      "iuse": [
+        "static"
+      ],
+      "use": [
+        "-static"
+      ],
+      "requires": {
+        "openssl": "^3.5.9",
+        "zlib": "^1.3.2"
+      },
+      "languages": [
+        "C"
+      ]
+    },
+    "thashlib": {
+      "version": "0.1.1",
+      "iuse": [
+        "static"
+      ],
+      "use": [
+        "-static"
+      ],
+      "requires": {
+        "tcl": ">=8.6.14",
+        "openssl": "^3.0.13"
+      },
+      "languages": [
+        "C",
+        "TCL"
+      ]
+    },
+    "tjson": {
+      "version": "1.0.30",
+      "iuse": [
+        "static"
+      ],
+      "use": [
+        "-static"
+      ],
+      "requires": {
+        "tcl": ">=8.6.14"
+      },
+      "languages": [
+        "C",
+        "TCL"
+      ]
+    },
+    "trequests": {
+      "version": "1.3.0",
+      "iuse": [
+        "static"
+      ],
+      "use": [
+        "-static"
+      ],
+      "requires": {
+        "curl": "^8.7.1",
+        "tcl": ">=8.6.14"
+      },
+      "languages": [
+        "C",
+        "TCL"
+      ]
+    }
+  },
+  "dependencies": {
+    "stripe-sdk-tcl-core": "^0.1.1",
+    "tcl": "^9.1.0"
+  }
+}

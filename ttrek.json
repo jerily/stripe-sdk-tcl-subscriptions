@@ -1,0 +1,41 @@
+{
+  "name": "stripe-sdk-tcl-subscriptions",
+  "version": "0.1.0",
+  "description": "Stripe Billing resources for Tcl.",
+  "url": "https://github.com/jerily/stripe-sdk-tcl-subscriptions",
+  "languages": [
+    "TCL"
+  ],
+  "dependencies": {
+    "tcl": "^9.1.0",
+    "stripe-sdk-tcl-core": "^0.1.1"
+  },
+  "devDependencies": {
+
+  },
+  "scripts": {
+
+  },
+  "build": {
+    "default": [
+      {
+        "cmd": "git",
+        "url": "https://github.com/jerily/stripe-sdk-tcl-subscriptions.git",
+        "branch": "main"
+      },
+      {
+        "cmd": "cd",
+        "dirname": "$SOURCE_DIR"
+      },
+      {
+        "cmd": "make_install",
+        "options": [
+          {
+            "name": "PREFIX",
+            "value": "$INSTALL_DIR"
+          }
+        ]
+      }
+    ]
+  }
+}
