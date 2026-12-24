@@ -1,6 +1,7 @@
 {
   "name": "stripe-sdk-tcl-subscriptions",
   "version": "0.1.0",
+  "license": "BSD-3-Clause",
   "description": "Stripe Billing resources for Tcl.",
   "url": "https://github.com/jerily/stripe-sdk-tcl-subscriptions",
   "languages": [
